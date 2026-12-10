@@ -29,7 +29,7 @@ Registration kind: `written-result`
 
 Yuri Bahturin, Lucio Centrone and Kauê Pereira posed Conjecture 31. Their Proposition 30, together with the complement and Fitting facts on pages 11–12, implies a counterexample to the literal statement. TrureTuring formalized a separate disproof using a central direct factor.
 
-Previous manuscript commit: `6987d9e0ab185c8c03869f072556b0211f9e8e6a`
+Previous manuscript commit: `f418b0677991bf1a7587f8ee869e5c3a29bec43b`
 
 ## 中文题面
 
@@ -41,6 +41,14 @@ Previous manuscript commit: `6987d9e0ab185c8c03869f072556b0211f9e8e6a`
 2. $G$ 是 Frobenius 群，并且存在一个 Frobenius 补群 $H$，使得 $H/\operatorname{Fit}(H)$ 有正规子群 $H_0$，满足 $H_0\cong\operatorname{SL}(2,5)\times T$，其中 $T$ 是有限群。$T$ 的每个 Sylow 子群都是循环群，且 $2$、$3$、$5$ 均不整除 $|T|$。
 
 这里，若子群 $H$ 满足 $\{1\}\subsetneq H\subsetneq G$，且对每个 $g\in G\setminus H$，都有 $H\cap gHg^{-1}=\{1\}$，则称其为 Frobenius 补群。$\operatorname{Fit}(H)$ 是 $H$ 的 Fitting 子群，即最大的正规幂零子群。$\operatorname{SL}(2,5)$ 是 $\mathbb{F}_5$ 上行列式为 $1$ 的 $2\times 2$ 矩阵所成的群。
+
+## Mathematical value
+
+Proposition 18 characterizes finite group algebras over an algebraically closed field of characteristic zero that admit regular quantum commutative decompositions. The conjecture asks for the stated Frobenius structure in the nonsolvable case.
+
+## 中文价值说明
+
+命题 18 证明，在代数闭的零特征域上，有限群的群代数具有正则量子交换分解当且仅当该群是峰群。该猜想问不可解的峰群是否必须具有题面所述的 Frobenius 群结构。
 
 [Portal preparation and Lean input](lean/preparation/portal-publication/README.md)
 
