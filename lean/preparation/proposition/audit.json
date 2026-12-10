@@ -1,0 +1,121 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "The degree set of the trivial group is {1}, and repeated dimensions contribute just one member to the set.",
+      "clause": "finite-peak-degrees",
+      "conclusion": "The existential bound is greatest for divisibility, with the relation e divides d in the order stated in section 4.",
+      "definitions": "The degree of an irreducible complex character is the complex dimension of its irreducible representation. Simple FDRep objects encode those representations.",
+      "dependencies": "The definitions use Mathlib FDRep, categorical simplicity and finrank over the complex numbers.",
+      "hypotheses": "The outer target provides a finite group. Membership in the degree set requires an actual simple finite-dimensional complex representation.",
+      "nonvacuity": "Every finite group has the trivial complex character of degree one. Peakness still requires a degree in the set divisible by all the others.",
+      "quantifiers": "A single degree d must belong to d(G), and each degree e in that same set must divide d.",
+      "scope_and_credit": "The definition is Bahturin, Centrone and Pereira’s, immediately before Proposition 18 on page 7.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "If both alternatives are false the disjunction fails. If both hold the exclusivity clause fails.",
+      "clause": "exclusive-dichotomy",
+      "conclusion": "The registered proposition affirms the dichotomy. Its full negation is the direction of the cited TrureTuring result.",
+      "definitions": "The conjunction of the disjunction and the negation of simultaneous satisfaction expresses exactly one alternative.",
+      "dependencies": "The outer proposition depends on IsPeak, Group.IsSolvable and AlternativeTwo with the definitions in this target.",
+      "hypotheses": "The only outer hypothesis is finite peakness. The Frobenius structure and solvability are conclusions in the two alternatives.",
+      "nonvacuity": "The trivial group satisfies the peak premise and the solvable alternative, and Proposition 30 supplies a nonsolvable peak instance.",
+      "quantifiers": "The proposition quantifies over every finite group G and applies the conclusion whenever IsPeak holds.",
+      "scope_and_credit": "Conjecture 31 on pages 12–13 is the authors’ literal statement. Their Proposition 30 and complement facts imply its negation, and TrureTuring formalizes a separate counterexample.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The trivial group satisfies solvability, and the subgroup inequalities exclude a Frobenius complement in that group.",
+      "clause": "solvability",
+      "conclusion": "Alternative (1) is exactly Group.IsSolvable G, and the outer conjunction enforces its exclusivity with alternative (2).",
+      "definitions": "Mathlib Group.IsSolvable agrees with the finite subnormal series with abelian factors described on page 7.",
+      "dependencies": "The predicate comes from Mathlib group theory. The related solvability criteria in Proposition 27 are surrounding results.",
+      "hypotheses": "The same finite peak premise governs both disjuncts. Solvability is evaluated on G as a whole.",
+      "nonvacuity": "Every finite abelian group is solvable and has character degree set {1}, so this branch has finite peak examples.",
+      "quantifiers": "For each finite peak group, the first disjunct is the solvability of the ambient group G.",
+      "scope_and_credit": "Alternative (1) is on page 13. The finite-group definition of solvability is in section 4 on page 7.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "A Frobenius complement by itself does not witness this branch when its Fitting quotient is too small to contain the required subgroup.",
+      "clause": "frobenius-witness",
+      "conclusion": "The branch holds exactly when some Frobenius complement also has a normal subgroup of the stated type in its fitting quotient.",
+      "definitions": "The first predicate is Definition 28 and the second packages the conditions on the fitting quotient of H.",
+      "dependencies": "The conjunction uses the local complement predicate and ComplementCondition, whose constituents are audited individually.",
+      "hypotheses": "Finiteness of the ambient group is inherited by each candidate subgroup, so its Fitting quotient is available.",
+      "nonvacuity": "The paper example has a Frobenius complement, yet all its complements have Fitting quotients of order at most sixty.",
+      "quantifiers": "The second alternative existentially chooses one subgroup H of G and imposes both predicates on that same H.",
+      "scope_and_credit": "The shared witness belongs to Conjecture 31 alternative (2) on page 13, with Definition 28 on page 11.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Both extreme subgroups are forbidden explicitly, including H equal to G where the outside-element implication is vacuous.",
+      "clause": "frobenius-complement",
+      "conclusion": "The intersection with each conjugate by an element outside H must be the identity subgroup, as in Definition 28.",
+      "definitions": "Bottom represents the identity subgroup, top represents G, and subgroup map by MulAut.conj g represents gHg inverse.",
+      "dependencies": "Mathlib supplies subgroup lattice operations and conjugation. No kernel witness is needed in the definition from page 11.",
+      "hypotheses": "The witness H must be a nontrivial proper subgroup of the finite ambient group G.",
+      "nonvacuity": "A nontrivial proper subgroup has at least one element outside it, so the condition places an actual restriction on a witness.",
+      "quantifiers": "AlternativeTwo supplies one subgroup H, and the conjugation condition tests every g of G outside that H.",
+      "scope_and_credit": "Definition 28 on page 11 and Conjecture 31 alternative (2) on page 13 use the same Frobenius complement.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "If the Fitting subgroup is all of H, the quotient is trivial and cannot contain a subgroup of the required type.",
+      "clause": "fitting-quotient",
+      "conclusion": "The desired H0 is required to be normal inside H modulo Fit(H), with the specified further structure.",
+      "definitions": "In a finite group the join of its normal nilpotent subgroups is its largest normal nilpotent subgroup, the Fitting subgroup.",
+      "dependencies": "The target uses the subgroup supremum and Subgroup.sSup_normal for the normality instance on the denominator.",
+      "hypotheses": "The complement inherits finiteness from G. Normality of the Fitting subgroup supplies the group quotient.",
+      "nonvacuity": "Requiring the stated subgroup and product structure prevents the trivial quotient from producing a witness.",
+      "quantifiers": "The group H is the chosen complement, and H0 is quantified over the subgroups of its Fitting quotient.",
+      "scope_and_credit": "The paper defines Fit in the proof of Corollary 29. The denominator Fit(H) in Conjecture 31 is part of the literal scope.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The trivial group remains eligible as T and leaves the SL(2,5) factor, which has order 120.",
+      "clause": "product-witness",
+      "conclusion": "The isomorphism is between H0 itself and the direct product of SL(2,5) with T.",
+      "definitions": "SL(2, ZMod 5) is the determinant-one group of two by two matrices over the field of five elements.",
+      "dependencies": "The matrix group notation, direct product group structure and multiplicative equivalence are Mathlib constructions.",
+      "hypotheses": "The T witness carries both Group and Finite instances. Its Sylow and order conditions are imposed in the same conjunction.",
+      "nonvacuity": "Nonempty of a MulEquiv expresses the existence of an actual group isomorphism for the witnesses.",
+      "quantifiers": "After choosing the normal subgroup H0 there must exist a finite group T and a multiplicative isomorphism.",
+      "scope_and_credit": "The product is specified by the authors in alternative (2) on page 13, with the matrix group defined on page 12.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "For primes absent from the order, the trivial Sylow subgroup is cyclic. This includes all primes for the trivial T.",
+      "clause": "cyclic-sylows",
+      "conclusion": "The condition is universal over the Sylow subgroups of T, exactly as in condition (2.1).",
+      "definitions": "A Sylow p-subgroup denotes a subgroup of maximal p-power order, and IsCyclic means generated by one element.",
+      "dependencies": "The target states the condition directly using Mathlib Sylow and IsCyclic under the prime instance.",
+      "hypotheses": "The prime class Fact p.Prime restricts the binders to prime p, and the witness T is finite.",
+      "nonvacuity": "For every prime divisor of the order, the finite-group Sylow theorem supplies a Sylow subgroup subject to the condition.",
+      "quantifiers": "For every natural prime p and every Sylow p-subgroup P of the same finite T, the target asks for IsCyclic P.",
+      "scope_and_credit": "This is condition (2.1) of Conjecture 31 on page 13, with the T from the same product witness.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Order one passes all three tests. If any one of the three primes divides the order, that test fails.",
+      "clause": "order-exclusions",
+      "conclusion": "The conjunction excludes each of 2, 3 and 5 from the prime divisors of the order, as in condition (2.2).",
+      "definitions": "Nat.card T is the order of the finite group T, and the negated divisibilities exclude the specified prime factors.",
+      "dependencies": "Natural-number divisibility and Nat.card are sufficient to express the three separate numerical restrictions.",
+      "hypotheses": "The existential finite instance on T ensures that Nat.card is its finite cardinality in this use.",
+      "nonvacuity": "Finite group orders such as one or seven satisfy these exclusions, so this order predicate is satisfiable.",
+      "quantifiers": "The exclusions apply separately to each of the three fixed primes and to the same witness T.",
+      "scope_and_credit": "The authors give this list in condition (2.2) on page 13. It applies to the order of T.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "fb49cbc62e623a48768b9e78336a9d8f1905edf6c381a8678dab83cfd03478e6",
+  "repository": "lean4human/L4H-20261210-052401-F5A5-bahturin-centrone-pereira-peak-group-conjecture",
+  "reviewer_operation": "site-review-0tXfAaRgEQhsLzYvEZLkGu0mSfxAX60FI4Bqaq4ll2Q",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The frozen manuscript and target cover the finite domain, the greatest degree for divisibility, the exact-one conclusion, and both alternatives, including Definition 28 and both conditions on T. Proposition 30 gives a nonsolvable peak Frobenius group. By the splitting after Definition 28 and the kernel equality in the proof of Corollary 29, any complement H is isomorphic to G/Fit(G) and hence to SL(2,5). The center of H has order two and lies in Fit(H), so the quotient has order at most 60. Every group of the form SL(2,5) times T has order at least 120. Thus both printed alternatives fail for the paper example. The separate TrureTuring declaration disproves the positive target by adjoining a central factor of order two, which precludes every Frobenius complement.",
+  "source_digest": "c697f2d4a8c74bd14a9202b4cd615ae2e0c083c7b551c7842717951f546f398e",
+  "target_id": "proposition"
+}

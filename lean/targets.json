@@ -24,6 +24,30 @@
           "value": "命题 18 证明，在代数闭的零特征域上，有限群的群代数具有正则量子交换分解当且仅当该群是峰群。该猜想问不可解的峰群是否必须具有题面所述的 Frobenius 群结构。"
         }
       },
+      "review": {
+        "boundary_cases": "The trivial group G and the trivial factor T are admitted at their respective binders. A complement must lie strictly between the trivial and whole subgroups.",
+        "correspondence": {
+          "conclusion": "Either solvability holds or there exists a complement with the specified normal subgroup in its Fitting quotient, with simultaneous satisfaction forbidden.",
+          "correspondence": "The audited spans pair the frozen README wording with the Lean degree set, divisibility, subgroup, quotient, direct product, Sylow and cardinality predicates.",
+          "definitions": "Use the peak group and solvability definitions in section 4, Definition 28 and the Fitting definition from the proof of Corollary 29.",
+          "hypotheses": "The ambient group is finite and has a greatest irreducible complex character degree for divisibility. All complement hypotheses belong inside alternative (2).",
+          "reviewer": "site-review-0tXfAaRgEQhsLzYvEZLkGu0mSfxAX60FI4Bqaq4ll2Q",
+          "scope": "The audit covers the literal positive conjecture through conditions (2.1) and (2.2). The original paper implies a counterexample, and the cited Lean declaration concludes the full negation.",
+          "source_statement": "Conjecture 31 in section 4.5 on pages 12–13 quantifies over peak groups and gives exactly one of alternatives (1) and (2)."
+        },
+        "dependencies": "The frozen target imports Mathlib. The later disproof is a separate pinned TrureTuring import in Solution.lean.",
+        "domains": "Finite groups G and T are Lean Type groups. The representation field is the complex numbers and the matrix group is over ZMod 5.",
+        "evidence": {
+          "audit_sha256": "0642d5267c003c912ffea1dccd42df5cb9357c29eb170a95e8b4f7ddbecf0e06",
+          "owner_pull_request": 1,
+          "proposal_sha256": "fb49cbc62e623a48768b9e78336a9d8f1905edf6c381a8678dab83cfd03478e6"
+        },
+        "nonvacuity": "The trivial character shows that the degree set is inhabited. Both abelian examples and the paper’s nonsolvable peak example satisfy the outer peak premise.",
+        "preparer": "site-publication-40a45ded1acd673a77e166af60976d5fae626c93",
+        "reviewer": "site-review-0tXfAaRgEQhsLzYvEZLkGu0mSfxAX60FI4Bqaq4ll2Q",
+        "source_sha256": "c697f2d4a8c74bd14a9202b4cd615ae2e0c083c7b551c7842717951f546f398e",
+        "target_digest": "3ac8ac2b96ca99d2ee423a19605c9e8f53c2161be95657b16f4397c1fc3a573d"
+      },
       "source": {
         "authors": [
           "Yuri Bahturin",
@@ -36,7 +60,7 @@
         "revision": "40a45ded1acd673a77e166af60976d5fae626c93",
         "sha256": "c697f2d4a8c74bd14a9202b4cd615ae2e0c083c7b551c7842717951f546f398e"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "3ac8ac2b96ca99d2ee423a19605c9e8f53c2161be95657b16f4397c1fc3a573d"
     }
   }
