@@ -11,7 +11,7 @@
   "schema": "mathesis.paper-targets.v1",
   "targets": {
     "proposition": {
-      "kind": "open-question",
+      "kind": "written-result",
       "reading": {
         "en": {
           "statement": "For a finite group $G$, let $d(G)$ be the set of degrees of its irreducible complex characters. Call $G$ a **peak group** if there is a $d\\in d(G)$ such that every $e\\in d(G)$ satisfies $e\\mid d$.\n\nThe conjecture asserts that for every finite peak group $G$, exactly one of the following holds.\n\n1. $G$ is solvable.\n2. $G$ is a Frobenius group with a Frobenius complement $H$ for which $H/\\operatorname{Fit}(H)$ has a normal subgroup $H_0$ with $H_0\\cong\\operatorname{SL}(2,5)\\times T$ for some finite group $T$. Every Sylow subgroup of $T$ is cyclic, and none of $2$, $3$, or $5$ divides $|T|$.\n\nHere a subgroup $H$ is a Frobenius complement if $\\{1\\}\\subsetneq H\\subsetneq G$ and every $g\\in G\\setminus H$ satisfies $H\\cap gHg^{-1}=\\{1\\}$. The Fitting subgroup $\\operatorname{Fit}(H)$ is the largest normal nilpotent subgroup of $H$, and $\\operatorname{SL}(2,5)$ is the group over $\\mathbb{F}_5$ of determinant-$1$ matrices of size $2\\times 2$.",
@@ -32,9 +32,9 @@
         ],
         "locator": "§4.5, Conjecture 31, pp. 12–13. The definition of a peak group is in §4, p. 7. Definition 28 and the proof of Corollary 29 on p. 11 define the Frobenius complement and Fitting subgroup, respectively.",
         "path": "README.md",
-        "prior_credit": "The paper proposes Conjecture 31 after constructing a nonsolvable Frobenius peak group in Proposition 30. TrureTuring later refutes the full conjecture in D5.S3.FiniteGroups.BahturinCentronePereiraPeakGroups.BCP31.result at 60e05b8f00446405fcf3d4251896a4c004852ef7. Its finite peak counterexample is nonsolvable and has a nontrivial center.",
-        "revision": "6987d9e0ab185c8c03869f072556b0211f9e8e6a",
-        "sha256": "cae2145dc0e864bbcf9e19c50fa7246a19d829d81e31b9931262971fb3b2944f"
+        "prior_credit": "Yuri Bahturin, Lucio Centrone and Kauê Pereira posed Conjecture 31. Their Proposition 30, together with the complement and Fitting facts on pages 11–12, implies a counterexample to the literal statement. TrureTuring formalized a separate disproof using a central direct factor.",
+        "revision": "f418b0677991bf1a7587f8ee869e5c3a29bec43b",
+        "sha256": "4e5ff61515ac23a03e7e330ac537290c73d1fa8df56573bbadf140a317cead27"
       },
       "state": "preparing",
       "target_digest": "3ac8ac2b96ca99d2ee423a19605c9e8f53c2161be95657b16f4397c1fc3a573d"
