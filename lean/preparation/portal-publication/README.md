@@ -26,3 +26,26 @@ The portal freezes the statement below and registers the exact [Lean target](../
 ## Definitions and assumptions
 
     $G$ is finite, and $d(G)$ contains a greatest degree for the divisibility order. The Lean target realizes each degree as the dimension of a simple finite-dimensional complex representation.
+
+## Source attribution
+
+Authors: Yuri Bahturin, Lucio Centrone, Kauê Pereira
+
+Location: §4.5, Conjecture 31, pp. 12–13. The definition of a peak group is in §4, p. 7. Definition 28 and the proof of Corollary 29 on p. 11 define the Frobenius complement and Fitting subgroup, respectively.
+
+Registration kind: `written-result`
+
+Yuri Bahturin, Lucio Centrone and Kauê Pereira posed Conjecture 31. Their Proposition 30, together with the complement and Fitting facts on pages 11–12, implies a counterexample to the literal statement. TrureTuring formalized a separate disproof using a central direct factor.
+
+Previous manuscript commit: `6987d9e0ab185c8c03869f072556b0211f9e8e6a`
+
+## 中文题面
+
+对有限群 $G$，记 $d(G)$ 为其不可约复特征标的次数集合。若存在 $d\in d(G)$，使每个 $e\in d(G)$ 都满足 $e\mid d$，则称 $G$ 为**峰群**。
+
+猜想断言，每个有限峰群 $G$ 都恰好满足以下两项中的一项。
+
+1. $G$ 可解。
+2. $G$ 是 Frobenius 群，并且存在一个 Frobenius 补群 $H$，使得 $H/\operatorname{Fit}(H)$ 有正规子群 $H_0$，满足 $H_0\cong\operatorname{SL}(2,5)\times T$，其中 $T$ 是有限群。$T$ 的每个 Sylow 子群都是循环群，且 $2$、$3$、$5$ 均不整除 $|T|$。
+
+这里，若子群 $H$ 满足 $\{1\}\subsetneq H\subsetneq G$，且对每个 $g\in G\setminus H$，都有 $H\cap gHg^{-1}=\{1\}$，则称其为 Frobenius 补群。$\operatorname{Fit}(H)$ 是 $H$ 的 Fitting 子群，即最大的正规幂零子群。$\operatorname{SL}(2,5)$ 是 $\mathbb{F}_5$ 上行列式为 $1$ 的 $2\times 2$ 矩阵所成的群。
